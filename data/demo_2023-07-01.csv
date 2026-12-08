@@ -1,0 +1,264 @@
+Unnamed: 0,transaction_date,transaction_time,transaction_qty,store_id,store_location,product_id,unit_price,product_category,product_type,product_detail
+148411,2023-07-01,07:04:51,2,3,Astoria,31,2.2,Coffee,Gourmet brewed coffee,Ethiopia Sm
+148412,2023-07-01,07:05:07,1,3,Astoria,46,2.5,Tea,Brewed Green tea,Serenity Green Tea Rg
+148417,2023-07-01,07:07:33,1,3,Astoria,24,3.0,Coffee,Drip coffee,Our Old Time Diner Blend Lg
+148420,2023-07-01,07:09:42,1,3,Astoria,29,2.5,Coffee,Gourmet brewed coffee,Columbian Medium Roast Rg
+148421,2023-07-01,07:09:42,1,3,Astoria,30,3.0,Coffee,Gourmet brewed coffee,Columbian Medium Roast Lg
+148423,2023-07-01,07:11:00,2,3,Astoria,22,2.0,Coffee,Drip coffee,Our Old Time Diner Blend Sm
+148425,2023-07-01,07:12:13,1,3,Astoria,37,3.0,Coffee,Barista Espresso,Espresso shot
+148426,2023-07-01,07:12:15,2,3,Astoria,31,2.2,Coffee,Gourmet brewed coffee,Ethiopia Sm
+148432,2023-07-01,07:14:07,2,3,Astoria,48,2.5,Tea,Brewed Black tea,English Breakfast Rg
+148433,2023-07-01,07:15:01,1,3,Astoria,59,4.5,Drinking Chocolate,Hot chocolate,Dark chocolate Lg
+148434,2023-07-01,07:15:01,1,3,Astoria,73,3.75,Bakery,Pastry,Almond Croissant
+148435,2023-07-01,07:15:07,1,3,Astoria,71,3.75,Bakery,Pastry,Chocolate Croissant
+148436,2023-07-01,07:15:19,1,3,Astoria,22,2.0,Coffee,Drip coffee,Our Old Time Diner Blend Sm
+148442,2023-07-01,07:20:01,2,3,Astoria,48,2.5,Tea,Brewed Black tea,English Breakfast Rg
+148449,2023-07-01,07:23:22,2,3,Astoria,42,2.5,Tea,Brewed herbal tea,Lemon Grass Rg
+148451,2023-07-01,07:25:25,2,3,Astoria,23,2.5,Coffee,Drip coffee,Our Old Time Diner Blend Rg
+148452,2023-07-01,07:25:39,2,3,Astoria,28,2.0,Coffee,Gourmet brewed coffee,Columbian Medium Roast Sm
+148461,2023-07-01,07:29:02,1,3,Astoria,29,2.5,Coffee,Gourmet brewed coffee,Columbian Medium Roast Rg
+148467,2023-07-01,07:33:46,1,3,Astoria,56,2.55,Tea,Brewed Chai tea,Spicy Eye Opener Chai Rg
+148469,2023-07-01,07:35:43,2,3,Astoria,24,3.0,Coffee,Drip coffee,Our Old Time Diner Blend Lg
+148470,2023-07-01,07:37:20,2,3,Astoria,34,2.45,Coffee,Premium brewed coffee,Jamaican Coffee River Sm
+148475,2023-07-01,07:39:31,2,3,Astoria,50,2.5,Tea,Brewed Black tea,Earl Grey Rg
+148479,2023-07-01,07:40:57,2,3,Astoria,30,3.0,Coffee,Gourmet brewed coffee,Columbian Medium Roast Lg
+148481,2023-07-01,07:41:25,1,3,Astoria,59,4.5,Drinking Chocolate,Hot chocolate,Dark chocolate Lg
+148485,2023-07-01,07:43:27,2,3,Astoria,22,2.0,Coffee,Drip coffee,Our Old Time Diner Blend Sm
+148486,2023-07-01,07:44:25,1,3,Astoria,52,2.5,Tea,Brewed Chai tea,Traditional Blend Chai Rg
+148493,2023-07-01,07:46:06,1,3,Astoria,37,3.0,Coffee,Barista Espresso,Espresso shot
+148494,2023-07-01,07:47:18,2,3,Astoria,44,2.5,Tea,Brewed herbal tea,Peppermint Rg
+148495,2023-07-01,07:47:18,1,3,Astoria,71,3.75,Bakery,Pastry,Chocolate Croissant
+148507,2023-07-01,07:58:30,2,3,Astoria,29,2.5,Coffee,Gourmet brewed coffee,Columbian Medium Roast Rg
+148516,2023-07-01,08:02:55,2,3,Astoria,35,3.1,Coffee,Premium brewed coffee,Jamaican Coffee River Rg
+148519,2023-07-01,08:03:19,1,3,Astoria,60,3.75,Drinking Chocolate,Hot chocolate,Sustainably Grown Organic Rg
+148521,2023-07-01,08:03:41,2,3,Astoria,58,3.5,Drinking Chocolate,Hot chocolate,Dark chocolate Rg
+148522,2023-07-01,08:03:41,1,3,Astoria,71,3.75,Bakery,Pastry,Chocolate Croissant
+148523,2023-07-01,08:03:44,1,3,Astoria,71,3.75,Bakery,Pastry,Chocolate Croissant
+148524,2023-07-01,08:05:37,1,3,Astoria,54,2.5,Tea,Brewed Chai tea,Morning Sunrise Chai Rg
+148537,2023-07-01,08:12:54,2,3,Astoria,47,3.0,Tea,Brewed Green tea,Serenity Green Tea Lg
+148538,2023-07-01,08:12:56,1,3,Astoria,54,2.5,Tea,Brewed Chai tea,Morning Sunrise Chai Rg
+148539,2023-07-01,08:12:56,1,3,Astoria,77,3.0,Bakery,Scone,Oatmeal Scone
+148542,2023-07-01,08:13:47,2,3,Astoria,41,4.25,Coffee,Barista Espresso,Cappuccino Lg
+148543,2023-07-01,08:13:47,1,3,Astoria,84,0.8,Flavours,Regular syrup,Chocolate syrup
+148546,2023-07-01,08:13:56,2,3,Astoria,31,2.2,Coffee,Gourmet brewed coffee,Ethiopia Sm
+148548,2023-07-01,08:14:16,1,3,Astoria,28,2.0,Coffee,Gourmet brewed coffee,Columbian Medium Roast Sm
+148550,2023-07-01,08:14:57,2,3,Astoria,57,3.1,Tea,Brewed Chai tea,Spicy Eye Opener Chai Lg
+148551,2023-07-01,08:15:41,1,3,Astoria,40,3.75,Coffee,Barista Espresso,Cappuccino
+148552,2023-07-01,08:15:41,1,3,Astoria,71,3.75,Bakery,Pastry,Chocolate Croissant
+148553,2023-07-01,08:15:41,1,3,Astoria,40,3.75,Coffee,Barista Espresso,Cappuccino
+148554,2023-07-01,08:15:41,1,3,Astoria,53,3.0,Tea,Brewed Chai tea,Traditional Blend Chai Lg
+148555,2023-07-01,08:15:41,1,3,Astoria,54,2.5,Tea,Brewed Chai tea,Morning Sunrise Chai Rg
+148556,2023-07-01,08:15:41,1,3,Astoria,39,4.25,Coffee,Barista Espresso,Latte Rg
+148557,2023-07-01,08:15:47,1,3,Astoria,46,2.5,Tea,Brewed Green tea,Serenity Green Tea Rg
+148561,2023-07-01,08:16:41,2,3,Astoria,51,3.0,Tea,Brewed Black tea,Earl Grey Lg
+148562,2023-07-01,08:16:41,1,3,Astoria,75,3.5,Bakery,Pastry,Croissant
+148569,2023-07-01,08:17:51,1,3,Astoria,30,3.0,Coffee,Gourmet brewed coffee,Columbian Medium Roast Lg
+148576,2023-07-01,08:19:20,2,3,Astoria,34,2.45,Coffee,Premium brewed coffee,Jamaican Coffee River Sm
+148578,2023-07-01,08:20:16,1,3,Astoria,27,3.5,Coffee,Organic brewed coffee,Brazilian Lg
+148579,2023-07-01,08:20:50,1,3,Astoria,44,2.5,Tea,Brewed herbal tea,Peppermint Rg
+148583,2023-07-01,08:21:42,1,3,Astoria,73,3.75,Bakery,Pastry,Almond Croissant
+148588,2023-07-01,08:23:59,1,3,Astoria,44,2.5,Tea,Brewed herbal tea,Peppermint Rg
+148589,2023-07-01,08:23:59,1,3,Astoria,83,14.0,Branded,Housewares,I Need My Bean! Latte cup
+148590,2023-07-01,08:24:25,2,3,Astoria,59,4.5,Drinking Chocolate,Hot chocolate,Dark chocolate Lg
+148591,2023-07-01,08:24:38,2,3,Astoria,40,3.75,Coffee,Barista Espresso,Cappuccino
+148592,2023-07-01,08:24:38,1,3,Astoria,65,0.8,Flavours,Sugar free syrup,Sugar Free Vanilla syrup
+148593,2023-07-01,08:24:48,2,3,Astoria,39,4.25,Coffee,Barista Espresso,Latte Rg
+148595,2023-07-01,08:25:25,1,3,Astoria,53,3.0,Tea,Brewed Chai tea,Traditional Blend Chai Lg
+148596,2023-07-01,08:25:25,1,3,Astoria,14,8.95,Loose Tea,Black tea,Earl Grey
+148598,2023-07-01,08:26:46,1,3,Astoria,48,2.5,Tea,Brewed Black tea,English Breakfast Rg
+148599,2023-07-01,08:27:43,1,3,Astoria,55,4.0,Tea,Brewed Chai tea,Morning Sunrise Chai Lg
+148603,2023-07-01,08:29:19,2,3,Astoria,58,3.5,Drinking Chocolate,Hot chocolate,Dark chocolate Rg
+148617,2023-07-01,08:34:46,1,3,Astoria,47,3.0,Tea,Brewed Green tea,Serenity Green Tea Lg
+148621,2023-07-01,08:36:47,1,3,Astoria,26,3.0,Coffee,Organic brewed coffee,Brazilian Rg
+148627,2023-07-01,08:38:12,1,3,Astoria,53,3.0,Tea,Brewed Chai tea,Traditional Blend Chai Lg
+148630,2023-07-01,08:40:28,2,3,Astoria,24,3.0,Coffee,Drip coffee,Our Old Time Diner Blend Lg
+148631,2023-07-01,08:40:28,2,3,Astoria,69,3.25,Bakery,Biscotti,Hazelnut Biscotti
+148632,2023-07-01,08:40:46,2,3,Astoria,42,2.5,Tea,Brewed herbal tea,Lemon Grass Rg
+148638,2023-07-01,08:43:53,2,3,Astoria,41,4.25,Coffee,Barista Espresso,Cappuccino Lg
+148639,2023-07-01,08:43:53,1,3,Astoria,65,0.8,Flavours,Sugar free syrup,Sugar Free Vanilla syrup
+148643,2023-07-01,08:45:01,2,3,Astoria,28,2.0,Coffee,Gourmet brewed coffee,Columbian Medium Roast Sm
+148647,2023-07-01,08:47:24,2,3,Astoria,41,4.25,Coffee,Barista Espresso,Cappuccino Lg
+148648,2023-07-01,08:47:24,2,3,Astoria,63,0.8,Flavours,Regular syrup,Carmel syrup
+148649,2023-07-01,08:47:24,1,3,Astoria,73,3.75,Bakery,Pastry,Almond Croissant
+148652,2023-07-01,08:48:11,1,3,Astoria,34,2.45,Coffee,Premium brewed coffee,Jamaican Coffee River Sm
+148654,2023-07-01,08:48:42,1,3,Astoria,50,2.5,Tea,Brewed Black tea,Earl Grey Rg
+148657,2023-07-01,08:50:28,1,3,Astoria,41,4.25,Coffee,Barista Espresso,Cappuccino Lg
+148664,2023-07-01,08:54:44,1,3,Astoria,37,3.0,Coffee,Barista Espresso,Espresso shot
+148665,2023-07-01,08:54:44,1,3,Astoria,63,0.8,Flavours,Regular syrup,Carmel syrup
+148670,2023-07-01,08:58:17,1,3,Astoria,59,4.5,Drinking Chocolate,Hot chocolate,Dark chocolate Lg
+148675,2023-07-01,08:59:40,2,3,Astoria,34,2.45,Coffee,Premium brewed coffee,Jamaican Coffee River Sm
+148676,2023-07-01,09:00:02,2,3,Astoria,50,2.5,Tea,Brewed Black tea,Earl Grey Rg
+148677,2023-07-01,09:00:04,1,3,Astoria,39,4.25,Coffee,Barista Espresso,Latte Rg
+148678,2023-07-01,09:00:23,2,3,Astoria,46,2.5,Tea,Brewed Green tea,Serenity Green Tea Rg
+148679,2023-07-01,09:00:40,2,3,Astoria,55,4.0,Tea,Brewed Chai tea,Morning Sunrise Chai Lg
+148683,2023-07-01,09:01:58,1,3,Astoria,71,3.75,Bakery,Pastry,Chocolate Croissant
+148685,2023-07-01,09:02:02,2,3,Astoria,35,3.1,Coffee,Premium brewed coffee,Jamaican Coffee River Rg
+148705,2023-07-01,09:12:12,1,3,Astoria,57,3.1,Tea,Brewed Chai tea,Spicy Eye Opener Chai Lg
+148711,2023-07-01,09:13:16,1,3,Astoria,48,2.5,Tea,Brewed Black tea,English Breakfast Rg
+148712,2023-07-01,09:13:16,1,3,Astoria,76,3.5,Bakery,Biscotti,Chocolate Chip Biscotti
+148714,2023-07-01,09:14:24,1,3,Astoria,36,3.75,Coffee,Premium brewed coffee,Jamaican Coffee River Lg
+148729,2023-07-01,09:19:23,2,3,Astoria,40,3.75,Coffee,Barista Espresso,Cappuccino
+148730,2023-07-01,09:19:23,1,3,Astoria,84,0.8,Flavours,Regular syrup,Chocolate syrup
+148731,2023-07-01,09:19:26,1,3,Astoria,53,3.0,Tea,Brewed Chai tea,Traditional Blend Chai Lg
+148733,2023-07-01,09:22:12,2,3,Astoria,46,2.5,Tea,Brewed Green tea,Serenity Green Tea Rg
+148734,2023-07-01,09:22:16,1,3,Astoria,48,2.5,Tea,Brewed Black tea,English Breakfast Rg
+148735,2023-07-01,09:22:16,1,3,Astoria,72,3.25,Bakery,Scone,Ginger Scone
+148737,2023-07-01,09:23:15,1,3,Astoria,37,3.0,Coffee,Barista Espresso,Espresso shot
+148738,2023-07-01,09:23:15,2,3,Astoria,84,0.8,Flavours,Regular syrup,Chocolate syrup
+148749,2023-07-01,09:26:37,1,3,Astoria,50,2.5,Tea,Brewed Black tea,Earl Grey Rg
+148750,2023-07-01,09:26:37,1,3,Astoria,56,2.55,Tea,Brewed Chai tea,Spicy Eye Opener Chai Rg
+148753,2023-07-01,09:26:54,1,3,Astoria,34,2.45,Coffee,Premium brewed coffee,Jamaican Coffee River Sm
+148754,2023-07-01,09:27:51,1,3,Astoria,61,4.75,Drinking Chocolate,Hot chocolate,Sustainably Grown Organic Lg
+148755,2023-07-01,09:29:10,2,3,Astoria,43,3.0,Tea,Brewed herbal tea,Lemon Grass Lg
+148756,2023-07-01,09:29:39,2,3,Astoria,31,2.2,Coffee,Gourmet brewed coffee,Ethiopia Sm
+148758,2023-07-01,09:30:38,1,3,Astoria,43,3.0,Tea,Brewed herbal tea,Lemon Grass Lg
+148759,2023-07-01,09:31:12,1,3,Astoria,30,3.0,Coffee,Gourmet brewed coffee,Columbian Medium Roast Lg
+148761,2023-07-01,09:32:15,2,3,Astoria,51,3.0,Tea,Brewed Black tea,Earl Grey Lg
+148762,2023-07-01,09:32:53,2,3,Astoria,42,2.5,Tea,Brewed herbal tea,Lemon Grass Rg
+148764,2023-07-01,09:33:40,1,3,Astoria,46,2.5,Tea,Brewed Green tea,Serenity Green Tea Rg
+148771,2023-07-01,09:36:36,2,3,Astoria,24,3.0,Coffee,Drip coffee,Our Old Time Diner Blend Lg
+148780,2023-07-01,09:39:57,2,3,Astoria,30,3.0,Coffee,Gourmet brewed coffee,Columbian Medium Roast Lg
+148781,2023-07-01,09:40:18,2,3,Astoria,35,3.1,Coffee,Premium brewed coffee,Jamaican Coffee River Rg
+148791,2023-07-01,09:43:16,1,3,Astoria,74,3.5,Bakery,Biscotti,Ginger Biscotti
+148794,2023-07-01,09:44:31,2,3,Astoria,39,4.25,Coffee,Barista Espresso,Latte Rg
+148795,2023-07-01,09:44:31,2,3,Astoria,65,0.8,Flavours,Sugar free syrup,Sugar Free Vanilla syrup
+148800,2023-07-01,09:45:47,2,3,Astoria,33,3.5,Coffee,Gourmet brewed coffee,Ethiopia Lg
+148806,2023-07-01,09:47:25,2,3,Astoria,31,2.2,Coffee,Gourmet brewed coffee,Ethiopia Sm
+148807,2023-07-01,09:47:29,1,3,Astoria,42,2.5,Tea,Brewed herbal tea,Lemon Grass Rg
+148810,2023-07-01,09:48:56,1,3,Astoria,59,4.5,Drinking Chocolate,Hot chocolate,Dark chocolate Lg
+148815,2023-07-01,09:51:22,2,3,Astoria,26,3.0,Coffee,Organic brewed coffee,Brazilian Rg
+148816,2023-07-01,09:51:22,1,3,Astoria,70,3.25,Bakery,Scone,Cranberry Scone
+148817,2023-07-01,09:51:37,2,3,Astoria,28,2.0,Coffee,Gourmet brewed coffee,Columbian Medium Roast Sm
+148818,2023-07-01,09:51:37,1,3,Astoria,76,3.5,Bakery,Biscotti,Chocolate Chip Biscotti
+148833,2023-07-01,09:57:10,1,3,Astoria,49,3.0,Tea,Brewed Black tea,English Breakfast Lg
+148837,2023-07-01,09:59:02,2,3,Astoria,44,2.5,Tea,Brewed herbal tea,Peppermint Rg
+148841,2023-07-01,10:01:21,2,3,Astoria,37,3.0,Coffee,Barista Espresso,Espresso shot
+148842,2023-07-01,10:01:21,1,3,Astoria,65,0.8,Flavours,Sugar free syrup,Sugar Free Vanilla syrup
+148843,2023-07-01,10:01:46,1,3,Astoria,61,4.75,Drinking Chocolate,Hot chocolate,Sustainably Grown Organic Lg
+148844,2023-07-01,10:01:46,1,3,Astoria,71,3.75,Bakery,Pastry,Chocolate Croissant
+148848,2023-07-01,10:04:15,2,3,Astoria,41,4.25,Coffee,Barista Espresso,Cappuccino Lg
+148849,2023-07-01,10:04:15,2,3,Astoria,84,0.8,Flavours,Regular syrup,Chocolate syrup
+148853,2023-07-01,10:07:05,1,3,Astoria,41,4.25,Coffee,Barista Espresso,Cappuccino Lg
+148854,2023-07-01,10:07:05,2,3,Astoria,84,0.8,Flavours,Regular syrup,Chocolate syrup
+148856,2023-07-01,10:08:41,1,3,Astoria,47,3.0,Tea,Brewed Green tea,Serenity Green Tea Lg
+148859,2023-07-01,10:09:16,1,3,Astoria,27,3.5,Coffee,Organic brewed coffee,Brazilian Lg
+148860,2023-07-01,10:09:51,2,3,Astoria,26,3.0,Coffee,Organic brewed coffee,Brazilian Rg
+148865,2023-07-01,10:11:57,1,3,Astoria,36,3.75,Coffee,Premium brewed coffee,Jamaican Coffee River Lg
+148866,2023-07-01,10:12:16,1,3,Astoria,79,3.75,Bakery,Scone,Jumbo Savory Scone
+148871,2023-07-01,10:13:18,1,3,Astoria,37,3.0,Coffee,Barista Espresso,Espresso shot
+148872,2023-07-01,10:13:18,1,3,Astoria,64,0.8,Flavours,Regular syrup,Hazelnut syrup
+148873,2023-07-01,10:13:18,1,3,Astoria,69,3.25,Bakery,Biscotti,Hazelnut Biscotti
+148879,2023-07-01,10:16:21,1,3,Astoria,32,3.0,Coffee,Gourmet brewed coffee,Ethiopia Rg
+148880,2023-07-01,10:16:21,1,3,Astoria,15,9.25,Loose Tea,Green tea,Serenity Green Tea
+148888,2023-07-01,10:17:55,1,3,Astoria,24,3.0,Coffee,Drip coffee,Our Old Time Diner Blend Lg
+148889,2023-07-01,10:18:47,2,3,Astoria,51,3.0,Tea,Brewed Black tea,Earl Grey Lg
+148891,2023-07-01,10:19:25,1,3,Astoria,49,3.0,Tea,Brewed Black tea,English Breakfast Lg
+148894,2023-07-01,10:20:16,2,3,Astoria,23,2.5,Coffee,Drip coffee,Our Old Time Diner Blend Rg
+148895,2023-07-01,10:20:16,1,3,Astoria,73,3.75,Bakery,Pastry,Almond Croissant
+148907,2023-07-01,10:23:58,2,3,Astoria,51,3.0,Tea,Brewed Black tea,Earl Grey Lg
+148908,2023-07-01,10:23:58,1,3,Astoria,70,3.25,Bakery,Scone,Cranberry Scone
+148917,2023-07-01,10:26:12,2,3,Astoria,27,3.5,Coffee,Organic brewed coffee,Brazilian Lg
+148920,2023-07-01,10:26:40,1,3,Astoria,49,3.0,Tea,Brewed Black tea,English Breakfast Lg
+148930,2023-07-01,10:29:31,1,3,Astoria,32,3.0,Coffee,Gourmet brewed coffee,Ethiopia Rg
+148931,2023-07-01,10:29:36,1,3,Astoria,60,3.75,Drinking Chocolate,Hot chocolate,Sustainably Grown Organic Rg
+148932,2023-07-01,10:29:36,1,3,Astoria,69,3.25,Bakery,Biscotti,Hazelnut Biscotti
+148933,2023-07-01,10:30:48,1,3,Astoria,28,2.0,Coffee,Gourmet brewed coffee,Columbian Medium Roast Sm
+148937,2023-07-01,10:31:20,2,3,Astoria,55,4.0,Tea,Brewed Chai tea,Morning Sunrise Chai Lg
+148938,2023-07-01,10:31:20,1,3,Astoria,72,3.25,Bakery,Scone,Ginger Scone
+148939,2023-07-01,10:31:35,1,3,Astoria,26,3.0,Coffee,Organic brewed coffee,Brazilian Rg
+148940,2023-07-01,10:31:46,2,3,Astoria,39,4.25,Coffee,Barista Espresso,Latte Rg
+148941,2023-07-01,10:31:46,1,3,Astoria,84,0.8,Flavours,Regular syrup,Chocolate syrup
+148942,2023-07-01,10:31:46,1,3,Astoria,75,3.5,Bakery,Pastry,Croissant
+148945,2023-07-01,10:32:35,2,3,Astoria,48,2.5,Tea,Brewed Black tea,English Breakfast Rg
+148949,2023-07-01,10:34:04,1,3,Astoria,44,2.5,Tea,Brewed herbal tea,Peppermint Rg
+148955,2023-07-01,10:36:42,2,3,Astoria,51,3.0,Tea,Brewed Black tea,Earl Grey Lg
+148956,2023-07-01,10:36:42,1,3,Astoria,49,3.0,Tea,Brewed Black tea,English Breakfast Lg
+148958,2023-07-01,10:37:48,2,3,Astoria,38,3.75,Coffee,Barista Espresso,Latte
+148959,2023-07-01,10:38:55,2,3,Astoria,42,2.5,Tea,Brewed herbal tea,Lemon Grass Rg
+148960,2023-07-01,10:39:06,1,3,Astoria,39,4.25,Coffee,Barista Espresso,Latte Rg
+148961,2023-07-01,10:39:06,1,3,Astoria,84,0.8,Flavours,Regular syrup,Chocolate syrup
+148963,2023-07-01,10:39:55,1,3,Astoria,24,3.0,Coffee,Drip coffee,Our Old Time Diner Blend Lg
+148973,2023-07-01,10:41:17,2,3,Astoria,39,4.25,Coffee,Barista Espresso,Latte Rg
+148974,2023-07-01,10:41:17,1,3,Astoria,63,0.8,Flavours,Regular syrup,Carmel syrup
+148975,2023-07-01,10:41:17,1,3,Astoria,72,3.25,Bakery,Scone,Ginger Scone
+148982,2023-07-01,10:43:35,2,3,Astoria,47,3.0,Tea,Brewed Green tea,Serenity Green Tea Lg
+148983,2023-07-01,10:44:32,1,3,Astoria,25,2.2,Coffee,Organic brewed coffee,Brazilian Sm
+148985,2023-07-01,10:46:27,2,3,Astoria,40,3.75,Coffee,Barista Espresso,Cappuccino
+148986,2023-07-01,10:46:27,1,3,Astoria,64,0.8,Flavours,Regular syrup,Hazelnut syrup
+148987,2023-07-01,10:47:11,2,3,Astoria,38,3.75,Coffee,Barista Espresso,Latte
+148988,2023-07-01,10:47:11,1,3,Astoria,14,8.95,Loose Tea,Black tea,Earl Grey
+148997,2023-07-01,10:51:35,2,3,Astoria,31,2.2,Coffee,Gourmet brewed coffee,Ethiopia Sm
+148999,2023-07-01,10:53:26,2,3,Astoria,30,3.0,Coffee,Gourmet brewed coffee,Columbian Medium Roast Lg
+149000,2023-07-01,10:53:26,1,3,Astoria,18,10.95,Loose Tea,Chai tea,Spicy Eye Opener Chai
+149010,2023-07-01,10:55:58,1,3,Astoria,57,3.1,Tea,Brewed Chai tea,Spicy Eye Opener Chai Lg
+149011,2023-07-01,10:55:58,1,3,Astoria,70,3.25,Bakery,Scone,Cranberry Scone
+149013,2023-07-01,10:56:48,1,3,Astoria,35,3.1,Coffee,Premium brewed coffee,Jamaican Coffee River Rg
+149015,2023-07-01,10:57:24,2,3,Astoria,40,3.75,Coffee,Barista Espresso,Cappuccino
+149016,2023-07-01,10:57:24,2,3,Astoria,63,0.8,Flavours,Regular syrup,Carmel syrup
+149019,2023-07-01,10:57:48,1,3,Astoria,35,3.1,Coffee,Premium brewed coffee,Jamaican Coffee River Rg
+149020,2023-07-01,10:58:22,2,3,Astoria,49,3.0,Tea,Brewed Black tea,English Breakfast Lg
+149021,2023-07-01,10:58:22,1,3,Astoria,83,14.0,Branded,Housewares,I Need My Bean! Latte cup
+149022,2023-07-01,11:00:00,2,3,Astoria,60,3.75,Drinking Chocolate,Hot chocolate,Sustainably Grown Organic Rg
+149024,2023-07-01,11:02:38,1,3,Astoria,23,2.5,Coffee,Drip coffee,Our Old Time Diner Blend Rg
+149025,2023-07-01,11:02:38,1,3,Astoria,76,3.5,Bakery,Biscotti,Chocolate Chip Biscotti
+149027,2023-07-01,11:05:56,2,3,Astoria,39,4.25,Coffee,Barista Espresso,Latte Rg
+149028,2023-07-01,11:10:02,2,3,Astoria,24,3.0,Coffee,Drip coffee,Our Old Time Diner Blend Lg
+149030,2023-07-01,11:12:31,1,3,Astoria,42,2.5,Tea,Brewed herbal tea,Lemon Grass Rg
+149034,2023-07-01,11:15:38,1,3,Astoria,52,2.5,Tea,Brewed Chai tea,Traditional Blend Chai Rg
+149039,2023-07-01,11:18:09,2,3,Astoria,43,3.0,Tea,Brewed herbal tea,Lemon Grass Lg
+149044,2023-07-01,11:19:33,1,3,Astoria,51,3.0,Tea,Brewed Black tea,Earl Grey Lg
+149045,2023-07-01,11:20:37,1,3,Astoria,44,2.5,Tea,Brewed herbal tea,Peppermint Rg
+149046,2023-07-01,11:20:37,1,3,Astoria,78,4.5,Bakery,Scone,Scottish Cream Scone 
+149054,2023-07-01,11:24:18,2,3,Astoria,52,2.5,Tea,Brewed Chai tea,Traditional Blend Chai Rg
+149066,2023-07-01,11:32:51,1,3,Astoria,76,3.5,Bakery,Biscotti,Chocolate Chip Biscotti
+149067,2023-07-01,11:33:24,1,3,Astoria,35,3.1,Coffee,Premium brewed coffee,Jamaican Coffee River Rg
+149068,2023-07-01,11:34:56,1,3,Astoria,52,2.5,Tea,Brewed Chai tea,Traditional Blend Chai Rg
+149071,2023-07-01,11:38:03,2,3,Astoria,59,4.5,Drinking Chocolate,Hot chocolate,Dark chocolate Lg
+149073,2023-07-01,11:38:59,2,3,Astoria,28,2.0,Coffee,Gourmet brewed coffee,Columbian Medium Roast Sm
+149074,2023-07-01,11:40:00,2,3,Astoria,44,2.5,Tea,Brewed herbal tea,Peppermint Rg
+149075,2023-07-01,11:40:03,2,3,Astoria,38,3.75,Coffee,Barista Espresso,Latte
+149076,2023-07-01,11:40:03,1,3,Astoria,64,0.8,Flavours,Regular syrup,Hazelnut syrup
+149082,2023-07-01,11:45:18,2,3,Astoria,43,3.0,Tea,Brewed herbal tea,Lemon Grass Lg
+149083,2023-07-01,11:45:18,1,3,Astoria,72,3.25,Bakery,Scone,Ginger Scone
+149085,2023-07-01,11:48:16,1,3,Astoria,57,3.1,Tea,Brewed Chai tea,Spicy Eye Opener Chai Lg
+149086,2023-07-01,11:50:43,2,3,Astoria,55,4.0,Tea,Brewed Chai tea,Morning Sunrise Chai Lg
+149088,2023-07-01,11:53:49,2,3,Astoria,61,4.75,Drinking Chocolate,Hot chocolate,Sustainably Grown Organic Lg
+149090,2023-07-01,11:57:52,1,3,Astoria,33,3.5,Coffee,Gourmet brewed coffee,Ethiopia Lg
+149091,2023-07-01,12:00:24,1,3,Astoria,34,2.45,Coffee,Premium brewed coffee,Jamaican Coffee River Sm
+149092,2023-07-01,12:03:24,1,3,Astoria,27,3.5,Coffee,Organic brewed coffee,Brazilian Lg
+149094,2023-07-01,12:04:31,1,3,Astoria,26,3.0,Coffee,Organic brewed coffee,Brazilian Rg
+149095,2023-07-01,12:04:31,1,3,Astoria,71,3.75,Bakery,Pastry,Chocolate Croissant
+149096,2023-07-01,12:10:35,1,3,Astoria,25,2.2,Coffee,Organic brewed coffee,Brazilian Sm
+149097,2023-07-01,12:10:35,1,3,Astoria,79,3.75,Bakery,Scone,Jumbo Savory Scone
+149098,2023-07-01,12:11:10,2,3,Astoria,39,4.25,Coffee,Barista Espresso,Latte Rg
+149099,2023-07-01,12:12:18,2,3,Astoria,22,2.0,Coffee,Drip coffee,Our Old Time Diner Blend Sm
+149100,2023-07-01,12:13:35,1,3,Astoria,26,3.0,Coffee,Organic brewed coffee,Brazilian Rg
+149105,2023-07-01,12:28:08,2,3,Astoria,25,2.2,Coffee,Organic brewed coffee,Brazilian Sm
+149106,2023-07-01,12:31:15,2,3,Astoria,60,3.75,Drinking Chocolate,Hot chocolate,Sustainably Grown Organic Rg
+149108,2023-07-01,12:40:14,1,3,Astoria,51,3.0,Tea,Brewed Black tea,Earl Grey Lg
+149113,2023-07-01,12:49:11,2,3,Astoria,24,3.0,Coffee,Drip coffee,Our Old Time Diner Blend Lg
+149114,2023-07-01,12:49:56,1,3,Astoria,40,3.75,Coffee,Barista Espresso,Cappuccino
+149115,2023-07-01,12:50:56,2,3,Astoria,40,3.75,Coffee,Barista Espresso,Cappuccino
+149116,2023-07-01,12:50:56,2,3,Astoria,76,3.5,Bakery,Biscotti,Chocolate Chip Biscotti
+149118,2023-07-01,12:54:17,2,3,Astoria,42,2.5,Tea,Brewed herbal tea,Lemon Grass Rg
+149121,2023-07-01,13:02:25,2,3,Astoria,57,3.1,Tea,Brewed Chai tea,Spicy Eye Opener Chai Lg
+149122,2023-07-01,13:02:25,1,3,Astoria,71,3.75,Bakery,Pastry,Chocolate Croissant
+149123,2023-07-01,13:03:49,2,3,Astoria,49,3.0,Tea,Brewed Black tea,English Breakfast Lg
+149128,2023-07-01,13:05:06,1,3,Astoria,33,3.5,Coffee,Gourmet brewed coffee,Ethiopia Lg
+149130,2023-07-01,13:08:25,2,3,Astoria,38,3.75,Coffee,Barista Espresso,Latte
+149140,2023-07-01,13:17:25,2,3,Astoria,34,2.45,Coffee,Premium brewed coffee,Jamaican Coffee River Sm
+149141,2023-07-01,13:19:03,2,3,Astoria,44,2.5,Tea,Brewed herbal tea,Peppermint Rg
+149142,2023-07-01,13:20:15,1,3,Astoria,27,3.5,Coffee,Organic brewed coffee,Brazilian Lg
+149143,2023-07-01,13:22:20,1,3,Astoria,51,3.0,Tea,Brewed Black tea,Earl Grey Lg
+149148,2023-07-01,13:28:06,2,3,Astoria,27,3.5,Coffee,Organic brewed coffee,Brazilian Lg
+149151,2023-07-01,13:30:30,2,3,Astoria,39,4.25,Coffee,Barista Espresso,Latte Rg
+149154,2023-07-01,13:44:26,1,3,Astoria,57,3.1,Tea,Brewed Chai tea,Spicy Eye Opener Chai Lg
+149158,2023-07-01,13:46:46,1,3,Astoria,23,2.5,Coffee,Drip coffee,Our Old Time Diner Blend Rg
+149161,2023-07-01,13:50:41,2,3,Astoria,27,3.5,Coffee,Organic brewed coffee,Brazilian Lg
+149162,2023-07-01,13:55:28,2,3,Astoria,33,3.5,Coffee,Gourmet brewed coffee,Ethiopia Lg
+149163,2023-07-01,13:55:28,2,3,Astoria,49,3.0,Tea,Brewed Black tea,English Breakfast Lg
+149166,2023-07-01,13:58:11,1,3,Astoria,40,3.75,Coffee,Barista Espresso,Cappuccino
+149167,2023-07-01,13:58:11,1,3,Astoria,64,0.8,Flavours,Regular syrup,Hazelnut syrup
+149168,2023-07-01,13:59:00,2,3,Astoria,23,2.5,Coffee,Drip coffee,Our Old Time Diner Blend Rg
+149169,2023-07-01,13:59:08,1,3,Astoria,31,2.2,Coffee,Gourmet brewed coffee,Ethiopia Sm
+149170,2023-07-01,13:59:40,1,3,Astoria,23,2.5,Coffee,Drip coffee,Our Old Time Diner Blend Rg
