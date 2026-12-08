@@ -52,6 +52,13 @@ Gradient Boosting 회귀 모델을 사용하였다.
 
 ## 7. 실행 방법
 
+### 원본 데이터 다운로드 및 실행 준비
+
+- 공식 데이터 페이지: [Maven Analytics - Coffee Shop Sales](https://mavenanalytics.io/data-playground/coffee-shop-sales)
+- 페이지에서 Coffee Shop Sales 데이터를 다운로드한 뒤 Excel 파일을 `data/Coffee Shop Sales.xlsx` 경로에 저장한다.
+- `app.py`는 시작할 때 이 원본 Excel 파일을 과거 거래 이력으로 불러오므로, 파일이 없으면 예측 서비스를 실행할 수 없다.
+- 저장된 모델 파일 `models/afternoon_sales_model.joblib`이 없으면 필요한 라이브러리를 설치한 뒤 `python train_model.py`를 먼저 실행해 모델을 생성한다. 모델 학습에도 원본 Excel 파일이 필요하다.
+
 필요한 라이브러리 설치:
 
     python -m pip install -r requirements.txt
