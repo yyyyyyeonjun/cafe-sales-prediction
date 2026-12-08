@@ -5,99 +5,94 @@ from typing import Any
 import joblib
 import pandas as pd
 
-from train_model import create_features
+from afternoon_sales_features import (
+    aggregate_daily_data,
+    build_prediction_features,
+    read_transactions,
+)
+
+
+MODEL_FILENAME = "afternoon_sales_model.joblib"
+REQUIRED_ARTIFACT_KEYS = {
+    "artifact_version",
+    "model",
+    "model_name",
+    "target_mode",
+    "feature_columns",
+    "category_names",
+    "cutoff_hour",
+    "start_date",
+    "history_end_date",
+}
 
 
 def load_resources() -> tuple[pd.DataFrame, dict[str, Any]]:
-    """매출 데이터와 저장된 모델을 불러오고 기본 유효성을 확인합니다."""
+    """과거 거래 이력과 새 잔여 매출 모델을 불러와 일치 여부를 확인합니다."""
     project_dir = Path(__file__).resolve().parent
-    data_path = project_dir / "data" / "daily_sales.csv"
-    model_path = project_dir / "models" / "sales_model.joblib"
+    workbook_path = project_dir / "data" / "Coffee Shop Sales.xlsx"
+    model_path = project_dir / "models" / MODEL_FILENAME
 
-    data = pd.read_csv(data_path)
-    required_columns = {"date", "store_id", "daily_sales"}
-    missing_columns = required_columns - set(data.columns)
-    if missing_columns:
-        raise ValueError(f"매출 데이터에 필요한 열이 없습니다: {', '.join(sorted(missing_columns))}")
-
-    data["date"] = pd.to_datetime(data["date"], errors="coerce")
-    data["daily_sales"] = pd.to_numeric(data["daily_sales"], errors="coerce")
-    if data[list(required_columns)].isna().any().any():
-        raise ValueError("매출 데이터의 날짜, 매장 또는 매출액에 결측값이 있습니다.")
-    if data.duplicated(["date", "store_id"]).any():
-        raise ValueError("날짜와 매장 조합이 중복된 매출 데이터가 있습니다.")
-
-    data = data.sort_values(["date", "store_id"]).reset_index(drop=True)
     artifact = joblib.load(model_path)
-    if "model" not in artifact or "feature_columns" not in artifact:
-        raise ValueError("저장된 모델 파일에 예측 모델 또는 특성 정보가 없습니다.")
-    return data, artifact
+    if not isinstance(artifact, dict) or not REQUIRED_ARTIFACT_KEYS.issubset(artifact):
+        raise ValueError("저장된 잔여 매출 모델에 필수 메타데이터가 없습니다.")
+    if artifact["artifact_version"] != 1 or artifact["target_mode"] != "remaining_sales":
+        raise ValueError("지원하지 않는 모델 버전 또는 예측 대상입니다.")
+    if artifact["cutoff_hour"] != 14:
+        raise ValueError("저장된 모델의 예측 기준 시각이 14시가 아닙니다.")
+
+    history_transactions = read_transactions(workbook_path)
+    history_end_date = pd.Timestamp(
+        history_transactions["transaction_date"].max()
+    )
+    if history_end_date != pd.Timestamp(artifact["history_end_date"]):
+        raise ValueError(
+            "원본 이력의 마지막 날짜가 모델 학습 당시와 다릅니다. "
+            "먼저 train_model.py를 실행해 모델을 다시 학습해 주세요."
+        )
+    history_data = aggregate_daily_data(
+        history_transactions,
+        artifact["category_names"],
+    )
+    return history_data, artifact
 
 
 def predict_daily_sales(
-    data: pd.DataFrame,
+    history_data: pd.DataFrame,
     artifact: dict[str, Any],
     prediction_date: pd.Timestamp,
     store_id: int,
-) -> float:
-    """예측일 이전의 매출만으로 해당 매장의 일일 매출을 예측합니다."""
-    available_stores = set(data["store_id"].astype(int).unique())
+    current_day_file: Path,
+) -> tuple[float, float, float]:
+    """14시 누적 매출에 예측한 잔여 매출을 더해 당일 전체 매출을 계산합니다."""
+    available_stores = set(history_data["store_id"].astype(int).unique())
     if store_id not in available_stores:
         store_list = ", ".join(str(store) for store in sorted(available_stores))
-        raise ValueError(f"매장 번호 {store_id}를 찾을 수 없습니다. 사용 가능한 매장: {store_list}")
-
-    latest_date = data["date"].max()
-    if prediction_date > latest_date + pd.Timedelta(days=1):
-        next_date = (latest_date + pd.Timedelta(days=1)).date()
         raise ValueError(
-            f"현재 실제 매출 데이터는 {latest_date.date()}까지 있습니다. "
-            f"다음 날인 {next_date} 예측까지만 가능합니다. "
-            "그 이후 날짜는 사이 날짜의 실제 매출 데이터가 필요합니다."
+            f"매장 번호 {store_id}를 찾을 수 없습니다. 사용 가능한 매장: {store_list}"
         )
 
-    # 예측일 당일과 이후의 실제 매출은 특성 생성에 포함하지 않습니다.
-    history = data.loc[data["date"] < prediction_date]
-    prediction_row = pd.DataFrame(
-        {
-            "date": [prediction_date],
-            "store_id": [store_id],
-            "daily_sales": [float("nan")],
-        }
-    )
-    feature_input = (
-        pd.concat([history, prediction_row], ignore_index=True)
-        .sort_values(["date", "store_id"])
-        .reset_index(drop=True)
-    )
-    all_features = create_features(feature_input, artifact["start_date"])
-    row_mask = (feature_input["date"] == prediction_date) & (
-        feature_input["store_id"] == store_id
-    )
-    feature_columns = artifact["feature_columns"]
-    prediction_features = all_features.loc[row_mask, feature_columns]
-
-    if prediction_features.empty:
-        raise ValueError("입력한 날짜와 매장에 해당하는 예측 특성을 만들 수 없습니다.")
-    missing_features = prediction_features.columns[
-        prediction_features.isna().any()
-    ].tolist()
-    if missing_features:
-        required_history = max(
-            (
-                int("".join(character for character in name if character.isdigit()))
-                for name in missing_features
-                if name.startswith(("sales_lag_", "sales_rolling_mean_"))
-            ),
-            default=1,
-        )
+    latest_date = pd.Timestamp(history_data["date"].max())
+    expected_date = latest_date + pd.Timedelta(days=1)
+    if prediction_date != expected_date:
         raise ValueError(
-            f"예측에 필요한 과거 매출 데이터가 부족합니다. "
-            f"이 모델은 최소 {required_history}일의 매장별 이력이 필요합니다. "
-            "과거 데이터가 충분한 날짜를 입력하거나 매출 데이터를 보완해 주세요."
+            f"과거 완결 매출은 {latest_date.date()}까지 있습니다. "
+            f"오늘 입력할 날짜는 바로 다음 날인 {expected_date.date()}이어야 합니다."
         )
 
-    model = artifact["model"]
-    return float(model.predict(prediction_features)[0])
+    current_day_transactions = read_transactions(current_day_file)
+    prediction_features, observed_pre14_sales = build_prediction_features(
+        history_data=history_data,
+        current_day_transactions=current_day_transactions,
+        prediction_date=prediction_date,
+        store_id=store_id,
+        category_names=artifact["category_names"],
+        start_date=pd.Timestamp(artifact["start_date"]),
+        feature_columns=artifact["feature_columns"],
+    )
+    remaining_sales = float(artifact["model"].predict(prediction_features)[0])
+    remaining_sales = max(remaining_sales, 0.0)
+    total_sales = observed_pre14_sales + remaining_sales
+    return total_sales, observed_pre14_sales, remaining_sales
 
 
 def read_prediction_date() -> pd.Timestamp:
@@ -128,24 +123,60 @@ def read_store_id(available_stores: set[int]) -> int:
         return store_id
 
 
+def read_transaction_file_path(project_dir: Path) -> Path:
+    """당일 거래 파일 경로를 입력받고 지원 형식과 파일 존재 여부를 확인합니다."""
+    while True:
+        file_text = input(
+            "14시 이전 거래가 포함된 당일 CSV/XLSX 파일 경로를 입력하세요: "
+        ).strip()
+        if not file_text:
+            print("거래 파일 경로를 입력해 주세요.")
+            continue
+
+        file_path = Path(file_text).expanduser()
+        if not file_path.is_absolute():
+            file_path = project_dir / file_path
+        if file_path.suffix.lower() not in {".csv", ".xlsx"}:
+            print("거래 파일은 CSV 또는 Excel(.xlsx) 형식이어야 합니다.")
+            continue
+        if not file_path.is_file():
+            print(f"파일을 찾을 수 없습니다: {file_path}")
+            continue
+        return file_path
+
+
 def main() -> None:
-    data, artifact = load_resources()
-    print("카페 일일 매출 예측 서비스")
-    print(f"학습된 모델: {artifact['model_name']}")
+    history_data, artifact = load_resources()
+    project_dir = Path(__file__).resolve().parent
+    print("카페 14시 기준 당일 매출 예측 서비스")
+    print(f"학습된 모델: {artifact['model_name']} (잔여 매출 예측)")
+    print(f"과거 매출 기준일: {history_data['date'].max().date()}")
+    print("당일 거래 파일은 14:00 이후 거래를 입력 특성에서 자동 제외합니다.")
+    print(
+        "필수 열: transaction_date, transaction_time, transaction_qty, "
+        "store_id, unit_price, product_category"
+    )
+
     prediction_date = read_prediction_date()
-    available_stores = set(data["store_id"].astype(int).unique())
+    available_stores = set(history_data["store_id"].astype(int).unique())
     store_id = read_store_id(available_stores)
+    current_day_file = read_transaction_file_path(project_dir)
 
     try:
-        prediction = predict_daily_sales(data, artifact, prediction_date, store_id)
-    except ValueError as error:
+        total_sales, observed_sales, remaining_sales = predict_daily_sales(
+            history_data,
+            artifact,
+            prediction_date,
+            store_id,
+            current_day_file,
+        )
+    except (OSError, ValueError) as error:
         print(f"\n예측할 수 없습니다: {error}")
         return
 
-    print(
-        f"\n{prediction_date.date()} 매장 {store_id}의 "
-        f"예상 일일 매출액: ${prediction:,.2f} USD"
-    )
+    print(f"\n14시 이전 실제 누적 매출: ${observed_sales:,.2f} USD")
+    print(f"14시 이후 예상 잔여 매출: ${remaining_sales:,.2f} USD")
+    print(f"{prediction_date.date()} 매장 {store_id} 예상 전체 매출: ${total_sales:,.2f} USD")
 
 
 if __name__ == "__main__":
